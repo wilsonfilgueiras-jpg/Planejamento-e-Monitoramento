@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestão e Colaboração Profissional</title>
+  <style>
+    :root {
+      --color-primary: #21808d;
+      --color-bg-1: #f5f5f5;
+      --color-surface: #fff;
+      --color-secondary: #cbd5e1;
+      --color-danger: #ff5459;
+      --color-success: #32b8c6;
+      --color-title: #13423b;
+      --color-text: #263238;
+      --color-muted: #6c757d;
+      --radius-base: 8px;
+      --space-16: 16px;
+      --space-24: 24px;
+      --shadow-md: 0 4px 8px rgba(0,0,0,0.06);
+    }
+    body {
+      font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      background: var(--color-bg-1);
+      color: var(--color-text);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: var(--color-primary);
+      color: #fff;
+      padding: 1.5rem 0;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: var(--color-surface);
+      padding: var(--space-24);
+      border-radius: var(--radius-base);
+      box-shadow: var(--shadow-md);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 2rem;
+      justify-content: center;
+    }
+    nav button {
+      background: var(--color-primary);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-base);
+      padding: 12px 20px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.2s;
+    }
+    nav button:hover, nav button.active {
+      background: var(--color-success);
+    }
+    h2, h3 {
+      color: var(--color-title);
+      margin-top: 1.5rem;
+    }
+    .section {
+      display: none;
+      animation: fadeIn 350ms;
+    }
+    .section.active {
+      display: block;
+    }
+    .media-img {
+      display: block;
+      margin: 14px 0;
+      max-width: 100%;
+      border-radius: var(--radius-base);
+      box-shadow: 0 2px 8px rgba(50,184,198,0.12);
+    }
+    .case {
+      background: var(--color-secondary);
+      border-radius: var(--radius-base);
+      padding: 12px 18px;
+      margin-top: 1rem;
+      margin-bottom: 1rem;
+      border-left: 5px solid var(--color-primary);
+    }
+    .example {
+      background: #e2f4f5;
+      border-left: 4px solid var(--color-success);
+      padding: 8px 12px;
+      margin: 12px 0;
+      border-radius: var(--radius-base);
+      color: var(--color-title);
+    }
+    .author {
+      color: var(--color-muted);
+      font-size: 0.97em;
+      padding-left: 0.4em;
+    }
+    ul {
+      margin-left: 1.2em;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(24px);}
+      to { opacity:1; transform: translateY(0);}
+    }
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      background: var(--color-success);
+      color: #fff;
+      border-radius: var(--radius-base);
+      font-size: 0.89em;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Gestão e Colaboração Profissional</h1>
+  <p>Engajamento, Reuniões, Análise de Problemas, Indicadores e Equipes</p>
+</header>
+<div class="container">
+  <nav id="menu">
+    <button class="active" onclick="showSection(0)">Engajamento e Cooperação</button>
+    <button onclick="showSection(1)">Condução de Reunião</button>
+    <button onclick="showSection(2)">Análise & Decisão</button>
+    <button onclick="showSection(3)">Indicadores de Monitoramento</button>
+    <button onclick="showSection(4)">Equipe de Trabalho</button>
+  </nav>
+
+  <section class="section active">
+    <h2>1. Engajamento e Cooperação nas Relações Profissionais</h2>
+
+    <h3>1.1 O papel da amabilidade</h3>
+    <p>
+      A amabilidade é essencial nas relações profissionais porque favorece a confiança, a comunicação e o ambiente colaborativo. Small gestures como cumprimentar colegas, ouvir com atenção e ajudar em tarefas reforçam relacionamentos. Segundo Daniel Goleman, a inteligência emocional — que inclui a amabilidade — é responsável por até 90% do sucesso profissional de líderes eficazes.
+    </p>
+    <p>
+      <b>Comportamentos amáveis no ambiente de trabalho:</b>
+    </p>
+    <ul>
+      <li>Cumprimentar e agradecer colegas diariamente</li>
+      <li>Oferecer ajuda espontaneamente</li>
+      <li>Demonstrar empatia em momentos de dificuldade</li>
+      <li>Celebrar conquistas da equipe</li>
+      <li>Praticar escuta ativa e validar sentimentos</li>
+    </ul>
+    <div class="example">
+      <b>Exemplo prático:</b> Ao iniciar uma reunião, o líder agradece o empenho de todos, reconhece individualmente contribuições recentes e pergunta sobre o bem-estar da equipe, criando um clima de respeito e motivação.
+    </div>
+    <div class="case">
+      <b>Estudo de caso - Google:</b> O Project Aristotle do Google identificou que equipes de alto desempenho tinham "segurança psicológica" como principal fator de sucesso. Isso significa que membros se sentem à vontade para se expressar, cometer erros e pedir ajuda — comportamentos fundamentados na amabilidade coletiva.
+    </div>
+    <img alt="Equipe colaborando e sendo amável no trabalho" class="media-img" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=700&q=80">
+
+    <h3>1.2 Estratégias para o engajamento e a cooperação</h3>
+    <p>
+      O engajamento é o compromisso emocional do colaborador com a organização e seus objetivos. Colaboradores engajados são 17% mais produtivos e 21% mais lucrativos para a empresa<sup class="author">[Gallup]</sup>.
+    </p>
+    <p><b>Principais estratégias:</b></p>
+    <ul>
+      <li><b>Comunicação clara, transparente e frequente:</b> Compartilhar metas, desafios e sucessos cria senso de pertencimento<sup class="author">[Great Place to Work]</sup></li>
+      <li><b>Reconhecimento constante:</b> Valorizar conquistas grandes e pequenas, publicamente e em particular</li>
+      <li><b>Desenvolvimento profissional:</b> Oferecer treinamentos, mentorias, planos de carreira e desafios alinhados às ambições individuais</li>
+      <li><b>Autonomia e confiança:</b> Permitir que colaboradores tomem decisões e liderem projetos<sup class="author">[Pink - Teoria da Motivação 3.0]</sup></li>
+      <li><b>Propósito compartilhado:</b> Conectar o trabalho individual aos valores e missão da empresa</li>
+      <li><b>Integração e cocriação:</b> Workshops, hackatons, design thinking sessions para resolver problemas em conjunto</li>
+      <li><b>Feedback contínuo:</b> Cultura de conversas regulares, não apenas avaliações anuais</li>
+      <li><b>Flexibilidade:</b> Horários flexíveis, trabalho híbrido e respeito ao equilíbrio vida-trabalho</li>
+    </ul>
+    <div class="case">
+      <b>Estudo de caso - Magazine Luiza:</b> A empresa implementou o programa "Todos pela Magalu", com reuniões mensais de feedback 360º, trilhas de desenvolvimento personalizadas e campanhas de reconhecimento peer-to-peer (colaboradores reconhecendo colegas). Resultado: aumento de 30% no índice de engajamento e redução de 15% no turnover em 18 meses.
+    </div>
+    <div class="example">
+      <b>Aplicação prática:</b> Criar um "mural de conquistas" físico ou digital onde colaboradores podem celebrar vitórias pessoais e da equipe, com comentários de apoio dos colegas.
+    </div>
+
+    <h3>1.3 Benefícios do engajamento e da cooperação no trabalho</h3>
+    <p>
+      Organizações com alta cooperação e engajamento superam concorrentes em todos os indicadores de desempenho<sup class="author">[MIT Sloan Management Review]</sup>.
+    </p>
+    <p><b>Benefícios mensuráveis:</b></p>
+    <ul>
+      <li><b>Produtividade aumentada:</b> Equipes engajadas são até 21% mais produtivas<sup class="author">[Gallup]</sup></li>
+      <li><b>Inovação acelerada:</b> Ambientes colaborativos geram 5x mais ideias implementáveis<sup class="author">[Dinesh Paliwal, MeetGeek]</sup></li>
+      <li><b>Redução de conflitos:</b> Comunicação aberta previne mal-entendidos e reduz tensões</li>
+      <li><b>Retenção de talentos:</b> Empresas com alto engajamento têm 59% menos turnover<sup class="author">[Corporate Leadership Council]</sup></li>
+      <li><b>Clima organizacional positivo:</b> Satisfação no trabalho impacta saúde mental e física dos colaboradores</li>
+      <li><b>Resultados financeiros:</b> Empresas no quartil superior de engajamento têm 23% mais lucratividade</li>
+      <li><b>Qualidade elevada:</b> Colaboradores engajados cometem 41% menos erros de qualidade</li>
+      <li><b>Atendimento superior:</b> Funcionários satisfeitos oferecem 10% melhor experiência ao cliente</li>
+    </ul>
+    <div class="case">
+      <b>Caso real - Zappos:</b> A empresa de e-commerce investe fortemente em cultura de cooperação e felicidade dos funcionários. Resultado: NPS (satisfação do cliente) acima de 75% e turnover voluntário de apenas 10% ao ano, muito abaixo da média do varejo (40-60%).
+    </div>
+    <img alt="Benefícios do engajamento profissional: motivação, produtividade e ambiente saudável" class="media-img" src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=700&q=80">
+  </section>
+
+  <section class="section">
+    <h2>2. Condução de Reunião</h2>
+    <h3>2.1 Tipos e Objetivos da reunião</h3>
+    <p>
+      Reuniões eficazes são propositais e estruturadas. Patrick Lencioni afirma que reuniões improdutivas custam às empresas bilhões anualmente. Conhecer os tipos corretos evita desperdício de tempo.
+    </p>
+    <p><b>Principais tipos de reuniões:</b></p>
+    <ul>
+      <li><b>Alinhamento (Stand-up/Daily):</b> Breve (15 min), diária, atualização rápida de progresso e obstáculos<sup class="author">[Metodologia Scrum]</sup></li>
+      <li><b>Planejamento (Planning):</b> Definição de cronogramas, recursos, responsabilidades e metas de projetos ou sprints</li>
+      <li><b>Tomada de decisão:</b> Análise de alternativas, votação ou consenso para escolhas estratégicas importantes</li>
+      <li><b>Brainstorming (Ideação):</b> Geração livre de ideias sem julgamentos, estimulando criatividade e inovação</li>
+      <li><b>Retrospectiva (Feedback):</b> Análise do que funcionou, o que melhorar e ações corretivas<sup class="author">[Agile Retrospectives]</sup></li>
+      <li><b>Informativa (Town Hall):</b> Líderes compartilham resultados, estratégias e respondem perguntas da equipe</li>
+      <li><b>Treinamento:</b> Capacitação em processos, ferramentas, habilidades técnicas ou comportamentais</li>
+      <li><b>One-on-One:</b> Conversas individuais entre líder e liderado para desenvolvimento, feedback e alinhamento</li>
+    </ul>
+    <div class="example">
+      <b>Exemplo - Daily Stand-up:</b> Equipe de desenvolvimento de software se reúne às 9h por 15 minutos. Cada pessoa responde: "O que fiz ontem?", "O que farei hoje?" e "Há algum impedimento?". Isso mantém transparência e agilidade.
+    </div>
+    <div class="case">
+      <b>Situação problema:</b> Uma empresa percebia que reuniões duravam 2h sem conclusões. Solução: Classificaram reuniões por tipo, criaram templates de pauta específicos e limitaram duração máxima. Resultado: redução de 40% no tempo em reuniões e aumento de 60% na implementação de decisões.
+    </div>
+    <img alt="Tipos de reuniões corporativas" class="media-img" src="https://images.unsplash.com/photo-1542744095-291d1f67b221?auto=format&fit=crop&w=700&q=80">
+
+    <h3>2.2 Planejamento</h3>
+    <p>
+      Um bom planejamento é 50% do sucesso da reunião. A regra de ouro: "Se você pode resolver por e-mail, não marque reunião"<sup class="author">[Jeff Bezos]</sup>.
+    </p>
+    <p><b>Checklist de planejamento:</b></p>
+    <ul>
+      <li><b>Objetivo SMART:</b> Específico, mensurável, atingível, relevante e temporal. Ex: "Definir 3 fornecedores para validação até sexta-feira"</li>
+      <li><b>Pauta detalhada:</b> Enviar 24-48h antes com tópicos, tempo estimado por item e materiais de leitura prévia</li>
+      <li><b>Participantes essenciais:</b> Convidar apenas quem pode decidir ou contribuir diretamente. Regra da pizza: se 2 pizzas não alimentam o grupo, há pessoas demais<sup class="author">[Jeff Bezos, Amazon]</sup></li>
+      <li><b>Duração realista:</b> Reuniões de 25 ou 50 minutos (não 30 ou 60) permitem intervalos entre compromissos</li>
+      <li><b>Horário estratégico:</b> Evite segunda de manhã cedo ou sexta à tarde; prefira meio da manhã ou início da tarde</li>
+      <li><b>Recursos preparados:</b> Apresentações testadas, conexão de vídeo funcionando, sala reservada, materiais impressos</li>
+      <li><b>Responsável definido:</b> Facilitador/moderador que controla tempo e mantém foco</li>
+      <li><b>Regras de etiqueta:</b> Celulares silenciados, laptops fechados (exceto para apresentação), pontualidade obrigatória</li>
+    </ul>
+    <div class="example">
+      <b>Template de convite eficaz:</b><br>
+      <b>Assunto:</b> [DECISÃO] Escolha de fornecedor logística - 50min<br>
+      <b>Objetivo:</b> Decidir entre 3 fornecedores pré-selecionados<br>
+      <b>Pauta:</b> 1) Apresentação fornecedores (15min) 2) Análise comparativa (20min) 3) Votação e decisão (15min)<br>
+      <b>Participantes:</b> Gerentes Compras, Logística, Financeiro<br>
+      <b>Preparação:</b> Ler análise de propostas (anexo) antes da reunião
+    </div>
+
+    <h3>2.3 Registros e Relatórios</h3>
+    <p>
+      "Se não está documentado, não aconteceu". Registros transformam discussões em ações concretas e criam histórico de decisões organizacionais.
+    </p>
+    <p><b>Elementos essenciais de uma ata de reunião:</b></p>
+    <ul>
+      <li><b>Cabeçalho:</b> Data, hora, local, participantes presentes e ausentes</li>
+      <li><b>Objetivos:</b> Propósito da reunião resumido em 1-2 frases</li>
+      <li><b>Decisões tomadas:</b> Lista clara e numerada de todas as decisões</li>
+      <li><b>Action items:</b> Tarefas específicas com responsável, prazo e critério de conclusão</li>
+      <li><b>Próximos passos:</b> O que acontecerá em seguida, incluindo próxima reunião se aplicável</li>
+      <li><b>Pendências:</b> Questões não resolvidas que precisam de mais informação ou discussão</li>
+      <li><b>Anexos:</b> Links para apresentações, planilhas ou documentos discutidos</li>
+    </ul>
+    <p><b>Boas práticas:</b></p>
+    <ul>
+      <li>Compartilhar ata em até 24 horas após a reunião</li>
+      <li>Usar formato padronizado e acessível (Google Docs, Notion, Confluence)</li>
+      <li>Destacar action items com @ menções para responsáveis serem notificados</li>
+      <li>Manter repositório centralizado de atas para consulta histórica</li>
+    </ul>
+    <div class="example">
+      <b>Exemplo de action item bem escrito:</b><br>
+      ❌ Ruim: "João verificará fornecedores"<br>
+      ✅ Bom: "@João Silva: Enviar 3 cotações de fornecedores logísticos com comparativo de custo e prazo até 30/11, compartilhar por e-mail com time"
+    </div>
+
+    <h3>2.4 Postura</h3>
+    <ul>
+      <li>Seja pontual e cordial</li>
+      <li>Escute ativamente</li>
+      <li>Evite interrupções desnecessárias</li>
+      <li>Respeite diferentes opiniões</li>
+    </ul>
+    <img alt="Postura profissional em reuniões" class="media-img" src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=700&q=80">
+
+    <h3>2.5 Técnicas de Apresentação</h3>
+    <ul>
+      <li>Utilize recursos visuais: slides, quadros, planilhas</li>
+      <li>Fale de forma clara, objetiva e pausada</li>
+      <li>Envolva o público: faça perguntas e proponha debates</li>
+      <li>Controle o tempo da exposição</li>
+    </ul>
+    <div class="case">
+      <b>Situação problema:</b> Durante uma apresentação, o gestor percebe pouco engajamento do público. Solução: Adotar perguntas interativas e exemplos do cotidiano dos colaboradores para trazer a audiência para a discussão.
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>3. Análise de Problema e Tomada de Decisão</h2>
+    <h3>3.1 Definição</h3>
+    <p>
+      A análise de problemas e tomada de decisão é um processo estruturado e sistemático para identificar causas-raiz, analisar alternativas e escolher a solução mais adequada com base em dados, critérios objetivos e impacto esperado. Peter Drucker afirma: "A decisão mais perigosa é não tomar decisão alguma".
+    </p>
+    <p><b>Etapas do processo decisório:</b></p>
+    <ol>
+      <li><b>Identificação do problema:</b> Reconhecer e definir claramente o desvio entre situação atual e desejada</li>
+      <li><b>Coleta de dados:</b> Reunir informações quantitativas e qualitativas relevantes</li>
+      <li><b>Análise de causas:</b> Investigar fatores que geraram o problema (causa-raiz)</li>
+      <li><b>Geração de alternativas:</b> Criar múltiplas soluções possíveis</li>
+      <li><b>Avaliação de alternativas:</b> Comparar opções usando critérios como custo, tempo, risco, impacto</li>
+      <li><b>Escolha da solução:</b> Decidir baseado em análise racional ou consenso</li>
+      <li><b>Implementação:</b> Executar a solução com plano de ação detalhado</li>
+      <li><b>Monitoramento:</b> Acompanhar resultados e ajustar se necessário</li>
+    </ol>
+    <div class="case">
+      <b>Modelo de decisão - Kepner-Tregoe:</b> Desenvolvido na década de 1960, essa metodologia estrutura a análise em 4 processos: Análise de Situação, Análise de Problema, Análise de Decisão e Análise de Problema Potencial. É amplamente usada em empresas Fortune 500 para decisões complexas.
+    </div>
+    <img alt="Fluxo de análise de problemas e decisão" class="media-img" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=700&q=80">
+
+    <h3>3.2 Relatórios de Análise de Indicadores</h3>
+    <p>
+      Consiste no levantamento e comparação de dados (KPIs) para embasar as decisões. Uso de gráficos facilita identificação de tendências e anomalias.
+    </p>
+
+    <h3>3.3 Identificação do Problema</h3>
+    <ul>
+      <li>Descreva objetivamente a situação</li>
+      <li>Levante dados e opiniões diversas</li>
+      <li>Faça perguntas-chave: onde, quando, quem, como</li>
+    </ul>
+
+    <h3>3.4 Identificação da Causa</h3>
+    <ul>
+      <li>Ferramenta dos “5 Porquês” para buscar a causa-raiz</li>
+      <li>Método de Ishikawa (Espinha de peixe): organiza causas por categorias</li>
+      <li>Consulta a especialistas e análise histórica</li>
+    </ul>
+    <div class="example">
+      Exemplo: Atrasos na entrega. 5 porquês → Atraso nos insumos, falha de comunicação, fornecedor não informado, sistema sem alerta automático, falta de integração de sistemas (causa-raiz).
+    </div>
+    <img alt="Gráfico de Espinha de peixe (Ishikawa)" class="media-img" src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Ishikawa_Fishbone_Diagram.png">
+
+    <h3>3.5 Técnicas para Solução de Problemas</h3>
+    <p><b>Ferramentas comprovadas para análise e decisão:</b></p>
+    <ul>
+      <li><b>Análise SWOT:</b> Mapeia Forças, Fraquezas, Oportunidades e Ameaças para visão 360º da situação</li>
+      <li><b>Diagrama de Ishikawa (Espinha de Peixe):</b> Organiza causas em categorias (6M: Método, Máquina, Material, Mão-de-obra, Medida, Meio ambiente)</li>
+      <li><b>5 Porquês:</b> Perguntar "por quê?" 5 vezes sucessivas até encontrar causa-raiz<sup class="author">[Taiichi Ohno, Toyota]</sup></li>
+      <li><b>Matriz de Decisão (Pugh Matrix):</b> Atribuir pesos aos critérios e pontuar cada alternativa para comparação objetiva</li>
+      <li><b>Árvore de Decisão:</b> Representação gráfica de alternativas, probabilidades e consequências para cada caminho</li>
+      <li><b>Brainstorming:</b> Geração livre de ideias em grupo, sem críticas iniciais, para explorar soluções criativas</li>
+      <li><b>Análise de Pareto (80/20):</b> Identificar os 20% de causas responsáveis por 80% dos problemas</li>
+      <li><b>Benchmarking:</b> Comparar práticas com líderes de mercado para identificar soluções comprovadas</li>
+      <li><b>Método PDCA:</b> Plan-Do-Check-Act para melhoria contínua iterativa<sup class="author">[Deming]</sup></li>
+      <li><b>Análise de Custo-Benefício:</b> Comparar custos de implementação versus benefícios esperados de cada alternativa</li>
+    </ul>
+    <div class="example">
+      <b>Aplicação prática - Matriz de Decisão:</b><br>
+      Escolha entre 3 softwares CRM. Critérios: Custo (peso 3), Usabilidade (peso 5), Integração (peso 4), Suporte (peso 2).<br>
+      Software A: (Custo:7 × 3) + (Usabilidade:9 × 5) + (Integração:6 × 4) + (Suporte:8 × 2) = 112 pontos<br>
+      Software B: 95 pontos | Software C: 108 pontos → <b>Escolha: Software A</b>
+    </div>
+    <div class="case">
+      <b>Caso Toyota - 5 Porquês:</b><br>
+      <b>Problema:</b> Robô parou de funcionar na linha de produção.<br>
+      <b>Por quê?</b> O fusível queimou por sobrecarga.<br>
+      <b>Por quê?</b> O rolamento não tinha lubrificação adequada.<br>
+      <b>Por quê?</b> A bomba de óleo não funcionava bem.<br>
+      <b>Por quê?</b> O eixo da bomba estava desgastado.<br>
+      <b>Por quê?</b> Não havia filtro, permitindo entrada de detritos.<br>
+      <b>Causa-raiz:</b> Ausência de filtro na bomba de óleo. Solução: Instalar filtro e revisar manutenção preventiva.
+    </div>
+    <img alt="Exemplo de matriz SWOT organizacional" class="media-img" src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=700&q=80">
+
+    <div class="case">
+      <b>Estudo de caso:</b> Uma fábrica enfrentava queda de produtividade. Foi utilizada a análise SWOT para mapear causas e oportunidades de melhoria. Resultado: Redefinição de processos e metas, aumentando a eficiência em 22% após 6 meses.
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>4. Indicadores de Monitoramento do Plano de Trabalho Operacional</h2>
+    <h3>4.1 Definição</h3>
+    <p>
+      Indicadores (KPIs) são métricas que mostram o desempenho do plano operacional: eficiência, produtividade, qualidade, custo e prazo.
+    </p>
+    <img alt="KPIs de desempenho em dashboard" class="media-img" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80">
+
+    <h3>4.2 Tipos de Indicadores</h3>
+    <p>
+      "O que não é medido não é gerenciado" <sup class="author">[Peter Drucker]</sup>. Indicadores transformam percepções em dados acionáveis.
+    </p>
+    <p><b>4.2.1 Tempo médio da atividade</b></p>
+    <p>Calcula a duração média para completar determinada tarefa. Útil para previsão de cronogramas e identificação de gargalos.</p>
+    <div class="example">
+      <b>Fórmula:</b> Tempo médio = Σ (tempo de cada atividade) ÷ número de atividades<br>
+      <b>Exemplo:</b> Atendimento ao cliente: (3min + 5min + 4min + 6min + 2min) ÷ 5 = 4 minutos
+    </div>
+
+    <p><b>4.2.2 Porcentagem de tarefas realizadas no prazo</b></p>
+    <p>Mede pontualidade e confiabilidade da equipe. Indica capacidade de planejamento e execução.</p>
+    <div class="example">
+      <b>Fórmula:</b> (Tarefas entregues no prazo ÷ Total de tarefas) × 100<br>
+      <b>Exemplo:</b> De 50 tarefas, 42 foram entregues no prazo = (42÷50) × 100 = 84%
+    </div>
+
+    <p><b>4.2.3 Porcentagem de tarefas concluídas</b></p>
+    <p>Avalia volume de trabalho finalizado versus planejado. Indica capacidade de entrega da equipe.</p>
+    <div class="example">
+      <b>Fórmula:</b> (Tarefas concluídas ÷ Tarefas planejadas) × 100<br>
+      <b>Meta ideal:</b> ≥ 95% para operações maduras
+    </div>
+
+    <p><b>4.2.4 Custo por recurso</b></p>
+    <p>Quanto cada recurso (humano, equipamento, material) custa ao projeto ou operação.</p>
+    <div class="example">
+      <b>Exemplo:</b> Desenvolvedor Sênior: salário R$ 12.000 + encargos 80% + benefícios R$ 2.000 = R$ 23.600/mês
+    </div>
+
+    <p><b>4.2.5 Custo por tarefa</b></p>
+    <p>Calcula investimento médio para completar cada atividade. Permite análise de viabilidade econômica.</p>
+    <div class="example">
+      <b>Fórmula:</b> Custo total do projeto ÷ Número de tarefas concluídas<br>
+      <b>Exemplo:</b> Campanha de marketing R$ 50.000 com 25 entregas = R$ 2.000 por tarefa
+    </div>
+
+    <p><b>4.2.6 Produtividade</b></p>
+    <p>Relação entre output (resultados) e input (recursos investidos). Quanto maior, melhor aproveitamento.</p>
+    <div class="example">
+      <b>Fórmula:</b> Produtividade = Output ÷ Input<br>
+      <b>Exemplo:</b> Fábrica produziu 10.000 unidades com 50 funcionários em 8h = 10.000 ÷ (50 × 8) = 25 unidades/hora-pessoa
+    </div>
+
+    <p><b>4.2.7 Eficiência</b></p>
+    <p>Compara resultados obtidos com resultados esperados. Mede aproveitamento do potencial.</p>
+    <div class="example">
+      <b>Fórmula:</b> Eficiência = (Resultado real ÷ Resultado esperado) × 100<br>
+      <b>Exemplo:</b> Meta: 100 vendas. Realizadas: 85 vendas = (85÷100) × 100 = 85% de eficiência
+    </div>
+    <div class="example">
+      Exemplo: Um time de atendimento acompanhou o tempo médio de resposta do chat (3 min.), detectando aumento para 5 min. A análise levou à revisão de processos e readequação de escala.
+    </div>
+    <img alt="Indicadores de produtividade em gráfico" class="media-img" src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=700&q=80">
+
+    <h3>4.3 Classificação dos Indicadores</h3>
+    <ul>
+      <li><b>Resultado:</b> metas tangíveis alcançadas</li>
+      <li><b>Desempenho:</b> eficiência e qualidade dos processos</li>
+      <li><b>Fatores Críticos:</b> aspectos estratégicos indispensáveis para o sucesso da operação
+        <span class="tag">Ex: prazo, orçamento</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>5. Equipe de Trabalho</h2>
+    <h3>5.1 Definição</h3>
+    <p>
+      Equipe é um grupo de pessoas com competências complementares, comprometidas com propósito, desempenho e abordagem comuns, pelos quais se responsabilizam mutuamente<sup class="author">[Katzenbach & Smith]</sup>.
+    </p>
+    <img alt="Colaboração em equipe no escritório" class="media-img" src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=700&q=80">
+
+    <h3>5.2 Diferença: Grupo x Equipe</h3>
+    <p>
+      Nem todo conjunto de pessoas trabalhando junto é uma equipe. A diferença está no nível de interdependência, compromisso e responsabilidade compartilhada.
+    </p>
+    <table style="width:100%; border-collapse: collapse; margin: 1rem 0;">
+      <thead>
+        <tr style="background: var(--color-primary); color: #fff;">
+          <th style="padding: 10px; border: 1px solid var(--color-secondary);">Aspecto</th>
+          <th style="padding: 10px; border: 1px solid var(--color-secondary);">Grupo</th>
+          <th style="padding: 10px; border: 1px solid var(--color-secondary);">Equipe</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);"><b>Objetivo</b></td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Individual ou fragmentado</td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Compartilhado e coletivo</td>
+        </tr>
+        <tr style="background: #f9f9f9;">
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);"><b>Responsabilidade</b></td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Individual</td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Mútua e coletiva</td>
+        </tr>
+        <tr>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);"><b>Liderança</b></td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Líder formal único</td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Compartilhada ou rotativa</td>
+        </tr>
+        <tr style="background: #f9f9f9;">
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);"><b>Comunicação</b></td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Vertical, hierárquica</td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Aberta, multidirecional</td>
+        </tr>
+        <tr>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);"><b>Resultado</b></td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Soma de esforços individuais</td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Sinergia (resultado > soma das partes)</td>
+        </tr>
+        <tr style="background: #f9f9f9;">
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);"><b>Conflito</b></td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Evitado ou reprimido</td>
+          <td style="padding: 8px; border: 1px solid var(--color-secondary);">Gerenciado construtivamente</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="example">
+      <b>Exemplo prático:</b><br>
+      <b>Grupo:</b> Vendedores de uma loja trabalhando individualmente para bater metas pessoais de comissão.<br>
+      <b>Equipe:</b> Squad de desenvolvimento ágil onde desenvolvedor, designer, QA e PO colaboram diariamente para entregar funcionalidade completa, compartilhando responsabilidade pelo resultado final.
+    </div>
+
+    <h3>5.3 Tipos de Equipe</h3>
+    <ul>
+      <li><b>Funcional:</b> membros da mesma área de atuação</li>
+      <li><b>Multifuncional:</b> diferentes especialidades e departamentos</li>
+      <li><b>Projetos:</b> formadas temporariamente para objetivos específicos</li>
+      <li><b>Autogeridas:</b> conduzem e monitoram o próprio trabalho</li>
+    </ul>
+
+    <h3>5.4 Monitoramento</h3>
+    <p>
+      Acompanhamento regular das tarefas, feedbacks, reuniões de acompanhamento de progresso e uso de dashboards de indicadores.
+    </p>
+
+    <h3>5.5 Avaliação de Desempenho das Equipes</h3>
+    <ul>
+      <li>Avaliação por objetivos (OKRs)</li>
+      <li>Avaliação 360º e feedbacks contínuos</li>
+      <li>Revisão de entregas e resultados</li>
+    </ul>
+
+    <h3>5.6 Softwares para gestão das equipes de trabalho</h3>
+    <ul>
+      <li>Trello, Asana, Monday.com: gestão de projetos e tarefas</li>
+      <li>Slack, Microsoft Teams: comunicação integrada</li>
+      <li>ClickUp, Jira: acompanhamento de metas e produtividade</li>
+    </ul>
+    <img alt="Softwares de gestão de equipes e projetos" class="media-img" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80">
+
+    <h3>5.7 Pesquisa de Clima</h3>
+    <p>
+      Ferramenta para medir satisfação, relações e ambiente do trabalho. Resultados orientam ações de gestão de pessoas.
+    </p>
+
+    <h3>5.8 Motivação</h3>
+    <p>
+      Motivação é a força interna que direciona comportamentos para alcançar objetivos. Colaboradores motivados são 31% mais produtivos e 3x mais criativos<sup class="author">[Harvard Business Review]</sup>.
+    </p>
+
+    <p><b>5.8.1 Ciclo Motivacional</b></p>
+    <p>Processo contínuo: Necessidade → Tensão → Comportamento → Satisfação (ou Frustração) → Nova necessidade</p>
+    <div class="example">
+      <b>Exemplo:</b> Colaborador precisa de reconhecimento (necessidade) → sente ansiedade (tensão) → trabalha mais horas (comportamento) → recebe elogio público (satisfação) → busca promoção (nova necessidade).
+    </div>
+
+    <p><b>5.8.2 Hierarquia de Necessidades de Maslow</b></p>
+    <p>Abraham Maslow organizou necessidades humanas em pirâmide de 5 níveis:</p>
+    <ol>
+      <li><b>Fisiológicas:</b> Alimentação, sono, saúde (salário adequado para subsistência)</li>
+      <li><b>Segurança:</b> Estabilidade, proteção (emprego estável, benefícios, ambiente seguro)</li>
+      <li><b>Sociais:</b> Pertencimento, relacionamentos (integração da equipe, amizades no trabalho)</li>
+      <li><b>Estima:</b> Reconhecimento, status (promoções, prêmios, elogios públicos)</li>
+      <li><b>Autorrealização:</b> Propósito, crescimento (desafios significativos, desenvolvimento contínuo)</li>
+    </ol>
+    <p><b>Aplicação gerencial:</b> Identificar em qual nível cada colaborador está e oferecer incentivos adequados. Não adianta oferecer autonomia (nível 5) para quem tem insegurança financeira (nível 1).</p>
+
+    <p><b>5.8.3 Fatores Motivacionais de Herzberg (Teoria dos Dois Fatores)</b></p>
+    <p>Frederick Herzberg identificou dois grupos de fatores:</p>
+    <p><b>Fatores Higiênicos</b> (previnem insatisfação, mas não motivam):</p>
+    <ul>
+      <li>Salário e benefícios</li>
+      <li>Condições físicas de trabalho</li>
+      <li>Políticas organizacionais</li>
+      <li>Relações interpessoais</li>
+      <li>Segurança no emprego</li>
+    </ul>
+    <p><b>Fatores Motivadores</b> (geram satisfação genuína):</p>
+    <ul>
+      <li>Reconhecimento e valorização</li>
+      <li>Realização e senso de propósito</li>
+      <li>Responsabilidade e autonomia</li>
+      <li>Crescimento profissional</li>
+      <li>Desafios significativos</li>
+    </ul>
+    <p><b>Insight principal:</b> Aumentar salário reduz insatisfação temporariamente, mas não motiva a longo prazo. Verdadeira motivação vem de trabalho significativo, reconhecimento e desenvolvimento.</p>
+
+    <p><b>5.8.4 Empowerment (Empoderamento)</b></p>
+    <p>Delegar poder de decisão, autonomia e responsabilidade aos colaboradores. Elementos do empowerment:</p>
+    <ul>
+      <li><b>Autonomia:</b> Liberdade para decidir como executar tarefas</li>
+      <li><b>Informação:</b> Acesso a dados necessários para decisões informadas</li>
+      <li><b>Conhecimento:</b> Treinamento adequado para exercer autonomia</li>
+      <li><b>Recompensa:</b> Reconhecimento pelos resultados alcançados</li>
+    </ul>
+    <div class="case">
+      <b>Caso Semco - Ricardo Semler:</b> A empresa brasileira Semco implementou autogestão radical: colaboradores definem salários, horários e projetos. Não há organograma fixo. Resultado: crescimento de 600% em 10 anos, turnover baixíssimo e satisfação de 90% dos funcionários. Demonstra poder do empowerment total.
+    </div>
+    <div class="case">
+      <b>Aplicação prática - Indústria automotiva:</b> Após pesquisa de clima indicando baixa motivação, a empresa: 1) Implementou programa de reconhecimento mensal "Destaque do Mês" com troféu e divulgação; 2) Permitiu flexibilidade de horário de entrada (6h às 9h); 3) Criou comitês de melhoria onde operadores propõem mudanças nos processos. Resultado: retenção aumentou 35% e produtividade 18% em 12 meses (aplicação direta de Herzberg).
+    </div>
+    <img alt="Hierarquia de necessidades de Maslow e Motivação" class="media-img" src="https://upload.wikimedia.org/wikipedia/commons/6/60/Maslows_Hierarchy_of_Needs.svg">
+
+    <h3>5.9 Treinamento de Equipes</h3>
+    <p>
+      Organizações que investem em treinamento têm 218% mais receita por colaborador e 24% maior margem de lucro<sup class="author">[ATD Research]</sup>. Treinamento não é custo, é investimento estratégico.
+    </p>
+
+    <p><b>5.9.1 Levantamento de Necessidades de Treinamento (LNT)</b></p>
+    <p>Processo sistemático para identificar gaps de conhecimento, habilidades e atitudes. Fontes de informação:</p>
+    <ul>
+      <li><b>Avaliações de desempenho:</b> Identificar competências abaixo do esperado</li>
+      <li><b>Objetivos estratégicos:</b> Novas metas exigem novas capacitações (ex: transformação digital)</li>
+      <li><b>Pesquisa de clima:</b> Feedbacks dos colaboradores sobre necessidades de desenvolvimento</li>
+      <li><b>Análise de processos:</b> Erros recorrentes indicam falta de conhecimento</li>
+      <li><b>Entrevistas com gestores:</b> Percepção de líderes sobre lacunas das equipes</li>
+      <li><b>Benchmarking:</b> Competências presentes em concorrentes de sucesso</li>
+    </ul>
+    <div class="example">
+      <b>Método estruturado:</b> Matriz de competências → Listar competências necessárias vs. competências atuais de cada colaborador → Calcular gaps → Priorizar treinamentos por impacto e urgência.
+    </div>
+
+    <p><b>5.9.2 Tipos de Treinamento</b></p>
+
+    <p><b>Treinamento Interno:</b></p>
+    <ul>
+      <li><b>Vantagens:</b> Baixo custo, adaptado à realidade da empresa, fortalece cultura organizacional</li>
+      <li><b>Formatos:</b> Workshops, palestras internas, job rotation, mentorias, comunidades de prática</li>
+      <li><b>Quando usar:</b> Processos específicos da empresa, onboarding, disseminação de boas práticas</li>
+    </ul>
+    <div class="example">
+      <b>Exemplo:</b> "Sextas do Conhecimento" - toda sexta, um colaborador apresenta tema de sua especialidade para os colegas (ex: Excel avançado, negociação, tendências do setor).
+    </div>
+
+    <p><b>Treinamento Externo:</b></p>
+    <ul>
+      <li><b>Vantagens:</b> Expertise especializada, certificações reconhecidas, networking externo, conhecimento atualizado</li>
+      <li><b>Formatos:</b> Cursos, certificações, congressos, MBAs, bootcamps, webinars</li>
+      <li><b>Quando usar:</b> Competências técnicas especializadas, liderança, inovação, tendências de mercado</li>
+    </ul>
+    <div class="example">
+      <b>Exemplo:</b> Enviar equipe de TI para certificação AWS Cloud Practitioner para suportar migração para nuvem.
+    </div>
+
+    <p><b>Treinamento On the Job:</b></p>
+    <ul>
+      <li><b>Vantagens:</b> Aprendizado prático imediato, sem afastar colaborador das atividades, baixo custo</li>
+      <li><b>Formatos:</b> Shadowing (observar colega experiente), coaching em tempo real, projetos-piloto, feedback contínuo</li>
+      <li><b>Quando usar:</b> Habilidades práticas, processos operacionais, adaptação de novos funcionários</li>
+    </ul>
+    <div class="example">
+      <b>Exemplo:</b> Novo vendedor acompanha vendedor sênior durante 30 dias, observando abordagens, negociações e fechamento de vendas antes de atuar sozinho.
+    </div>
+
+    <p><b>Modelo 70-20-10 (Center for Creative Leadership):</b></p>
+    <ul>
+      <li><b>70% aprendizado experiencial:</b> Desafios reais, projetos, responsabilidades expandidas</li>
+      <li><b>20% aprendizado social:</b> Feedbacks, mentoria, coaching, observação de pares</li>
+      <li><b>10% aprendizado formal:</b> Cursos, treinamentos estruturados, leituras</li>
+    </ul>
+
+    <div class="case">
+      <b>Caso prático - Varejista nacional:</b> LNT identificou baixo conhecimento em atendimento consultivo. Ações: 1) Treinamento interno de 8h sobre técnicas de vendas consultivas (formal); 2) Shadowing de 2 semanas com vendedores top performers (on the job); 3) Curso externo de comunicação não-violenta para líderes (externo). Resultado: NPS aumentou de 68 para 82 em 6 meses, conversão de vendas subiu 27%.
+    </div>
+  </section>
+</div>
+<script>
+  function showSection(index) {
+    const sections = document.querySelectorAll('.section');
+    const buttons = document.querySelectorAll('nav button');
+    sections.forEach((section, i) => {
+      if(i === index) section.classList.add('active')
+      else section.classList.remove('active')
+    });
+    buttons.forEach((btn, i) => {
+      if(i === index) btn.classList.add('active')
+      else btn.classList.remove('active')
+    });
+  }
+</script>
+</body>
+</html>
